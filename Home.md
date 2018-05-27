@@ -21,11 +21,11 @@ sudo ln -s /usr/share/munin/plugins/3rd-plugins/pisense_ pisense_volt
 sudo ln -s /usr/share/munin/plugins/3rd-plugins/pisense_ pisense_clock
 ```
  5. allow pisense_ to run as root
-   5.1 create new munin plugin config file
+   - create new munin plugin config file
 ```
 sudo nano -w /etc/munin/plugin-conf.d/pisense
 ```
-   5.2 add following config
+   - add following config
 ```
 # making pisense_ run as root user
 [pisense_*]
